@@ -1,1 +1,5 @@
-oieeee
+git init
+git add .
+git commit -m "comentário"
+git remote LINK DO GITHB
+git push origin 
